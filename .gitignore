@@ -1,0 +1,30 @@
+# Node
+node_modules/
+build/
+dist/
+.env
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+*.egg-info/
+
+# VS Code
+.vscode/
+
+# Devcontainer
+.devcontainer/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+*.swp
+
+# MCP
+mcp.json

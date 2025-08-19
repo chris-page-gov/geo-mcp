@@ -1,0 +1,19 @@
+{
+  "name": "geo-mcp",
+  "version": "1.0.0",
+  "description": "A Model Context Protocol (MCP) server for geospatial tools, based on the official MCP SDK.",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  },
+  "type": "module"
+}
